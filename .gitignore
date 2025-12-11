@@ -1,0 +1,7 @@
+/.env
+/.venv
+/advanced_sentiment.db
+/market_sentiment_20251105.json
+/market_sentiment_20251203.json
+/Python BE.zip
+/__pycache__
